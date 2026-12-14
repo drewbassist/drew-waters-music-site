@@ -5,8 +5,8 @@
     "artist": "aiken.waters",
     "year": "2026",
     "cover": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_images/discussions_volume_6_dec_2026.png",
-    "notes": "",
-    "credits": "\n        <div class=\"dw-credit-line\">the next chapter of an ongoing nyc/la collaboration.</div>\n        <div class=\"dw-credits-title\" style=\"margin-top: 24px;\">credits</div>\n        <div class=\"dw-credit-line\">released December 14, 2026</div>\n        <div class=\"dw-credit-line\" style=\"margin-top: 16px;\">matt aiken, drums, tracking, some vibrophone</div>\n        <div class=\"dw-credit-line\">drew waters, guitar, tracking, mixing, some xylophone.</div>\n      ",
+    "notes": "the next chapter of an ongoing nyc/la collaboration.",
+    "credits": "\n        <div class=\"dw-credits-title\">credits</div>\n        <div class=\"dw-credit-line\">released December 14, 2026</div>\n        <div class=\"dw-credit-line\" style=\"margin-top: 16px;\">matt aiken, drums, tracking, some vibrophone</div>\n        <div class=\"dw-credit-line\">drew waters, guitar, tracking, mixing, some xylophone.</div>\n      ",
     "tracks": [
       {
         "title": "h on h",
