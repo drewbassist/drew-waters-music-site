@@ -1,5 +1,36 @@
 [
   {
+    "id": "discussions_for_bass_and_drums_volume_6",
+    "title": "discussions for bass and drums volume 6",
+    "artist": "aiken.waters",
+    "year": "2026",
+    "cover": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_images/discussions_volume_6_dec_2026.png",
+    "notes": "",
+    "credits": "\n        <div class=\"dw-credits-title\">credits</div>\n        <div class=\"dw-credit-line\">drew waters</div>\n        <div class=\"dw-credit-line\">matt aiken</div>\n      ",
+    "tracks": [
+      {
+        "title": "h on h",
+        "audio": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_audio/discussions%20for%20bass%20and%20drums%20volume%206/aiken_waters_9_12_2026_v2.wav"
+      },
+      {
+        "title": "west 54th street",
+        "audio": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_audio/discussions%20for%20bass%20and%20drums%20volume%206/aiken_waters_9_13_2026_v1.wav"
+      },
+      {
+        "title": "madison & e123 st",
+        "audio": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_audio/discussions%20for%20bass%20and%20drums%20volume%206/aiken_waters_10_4_26_v4.wav"
+      },
+      {
+        "title": "smb & detroit",
+        "audio": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_audio/discussions%20for%20bass%20and%20drums%20volume%206/aiken_waters_11_14_2026_v3.wav"
+      },
+      {
+        "title": "nichols canyon",
+        "audio": "https://drewprototypes.s3.us-west-1.amazonaws.com/drew-waters-music.com/album_audio/discussions%20for%20bass%20and%20drums%20volume%206/aiken_waters_11_22_2026_v2.wav"
+      }
+    ]
+  },
+  {
     "id": "discussions_for_bass_and_drums_volume_5",
     "title": "discussions for bass and drums volume 5",
     "year": "2026",
